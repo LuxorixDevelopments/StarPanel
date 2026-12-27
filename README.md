@@ -4,7 +4,7 @@ A touch cockpit for Star Citizen on the Corsair XENEON EDGE. StarPanel shows liv
 
 ![StarPanel in flight view](images/starpanel.png)
 
-This page provides the free helper app for Windows. The iCUE widget connects to it.
+This page provides the free helper app for Windows. The StarPanel widget for iCUE connects to it. You get the widget on the Elgato Marketplace.
 
 **[Download StarPanel.exe](https://github.com/Luxorix156/StarPanel/releases/latest)**
 
@@ -30,8 +30,8 @@ Only do this if you downloaded `StarPanel.exe` from this page. To check your fil
 1. In Star Citizen, open Options > Comms, FOIP, VR & Head Tracking. Turn on telemetry and actions, then copy the Game Telemetry Passphrase.
 2. Start `StarPanel.exe`. If Windows shows a blue warning, click **More info**, then **Run anyway**.
 3. Read and accept the terms, then paste the passphrase.
-4. Click "Save and install widget in iCUE" and allow access to localhost. Then place the StarPanel widget on the display in size Extra Large.
-5. If you got the widget from the Elgato Marketplace instead, it shows a four-digit number. Confirm the same number in the StarPanel settings. You only do this once.
+4. Get the StarPanel widget from the Elgato Marketplace and add it in iCUE in size Extra Large. Allow access to localhost.
+5. The widget shows a four-digit number. Confirm the same number in the StarPanel settings. You only do this once.
 
 The app has a built-in guide. Open it from the settings or from the menu of the icon next to the clock.
 
@@ -51,6 +51,6 @@ Open an [issue](https://github.com/Luxorix156/StarPanel/issues). Issues are publ
 
 ## Legal
 
-StarPanel is a free, unofficial fan project. It is not endorsed or supported by Cloud Imperium Games, Roberts Space Industries, Corsair or Elgato. It uses the Star Citizen telemetry interface under the Star Citizen Developer Terms and Licence. All licence texts are in [LICENSES.txt](LICENSES.txt).
+StarPanel is an unofficial fan project. It is not endorsed or supported by Cloud Imperium Games, Roberts Space Industries, Corsair or Elgato. It uses the Star Citizen telemetry interface under the Star Citizen Developer Terms and Licence. All licence texts are in [LICENSES.txt](LICENSES.txt).
 
 
